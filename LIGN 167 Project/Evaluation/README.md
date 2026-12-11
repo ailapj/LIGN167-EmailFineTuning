@@ -51,6 +51,3 @@ Everything here comes from `Stage 2/notebooks/03_stage2_train_eval.ipynb`, on 50
 - **The variants don't differ on any human measure.** Shuffle has the lowest hallucination rate, but the difference from ordered isn't significant (−0.10, p = 0.12). Augmentation buys order robustness at no human-rated cost.
 - **Robustness check.** Raters differ in strictness (mean fluency from 2.96 to 3.78), and 16 emails were split across raters. The same pattern holds on only the 34 single-rater emails, and after subtracting each rater's mean.
 - **Caveats.** 50 emails; the raters are project authors; blind only for the fine-tuned models (bullets-only and zero-shot t5 are recognizable); no inter-rater agreement.
-
-## Still to do
-- The human-written bullets test set.
