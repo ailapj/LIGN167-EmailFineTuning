@@ -1,0 +1,15 @@
+# Python 3.10+. For RTX 50-series GPUs install torch from the CUDA 12.8 index first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+transformers>=4.46
+datasets
+sentencepiece
+accelerate
+nltk
+datasketch
+rouge_score
+bert_score
+numpy
+pandas
+openpyxl
+jupyter
