@@ -1,0 +1,7 @@
+run,stage1_model,rougeL,bertscore_F,test_ppl,bullet_recall,coverage,order_pairwise_rougeL,order_ref_rougeL_std,epochs_run,train_min
+baseline_bullets_only,google-t5/t5-base,0.494,0.427,,1.0,,,,,
+baseline_zeroshot_t5,google-t5/t5-base,0.099,-0.146,,0.2,0.191,,,,
+baseline_zeroshot_flan,google-t5/t5-base,0.335,0.273,,0.681,0.586,,,,
+ordered_t5-base,google-t5/t5-base,0.481,0.416,10.248,0.984,0.85,0.604,0.051,5.0,13.1
+shuffle_t5-base,google-t5/t5-base,0.472,0.418,10.254,0.982,0.845,0.725,0.035,5.0,12.9
+shuffle_drop_t5-base,google-t5/t5-base,0.477,0.419,10.208,0.985,0.833,0.728,0.037,5.0,12.9

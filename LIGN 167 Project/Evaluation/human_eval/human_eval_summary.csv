@@ -1,0 +1,7 @@
+system,n_emails,fluency,fluency_ci_lo,fluency_ci_hi,faithful,faithful_ci_lo,faithful_ci_hi,hallucination_rate,hallucination_rate_ci_lo,hallucination_rate_ci_hi
+baseline_bullets_only,50,3.36,3.16,3.56,4.98,4.94,5.0,0.02,0.0,0.06
+baseline_zeroshot_t5,50,1.34,1.16,1.54,1.7,1.36,2.1,0.04,0.0,0.1
+baseline_zeroshot_flan,50,3.58,3.32,3.82,3.72,3.4,4.02,0.44,0.3,0.58
+ordered_t5-base,50,3.84,3.68,4.0,4.2,3.94,4.46,0.4,0.26,0.54
+shuffle_t5-base,50,3.8,3.6,3.98,4.32,4.06,4.56,0.3,0.18,0.42
+shuffle_drop_t5-base,50,3.8,3.62,3.98,4.18,3.9,4.44,0.38,0.24,0.52
