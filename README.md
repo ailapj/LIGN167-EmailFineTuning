@@ -2,7 +2,7 @@
 
 Can a small encoder-decoder model learn to turn a few bullet points into a full email when no dataset pairs emails with their authors' notes? We build synthetic training pairs by summarizing Enron emails (AESLC) into bullets with t5-base, then fine-tune t5-base (220M parameters) to recover each email from its bullets.
 
-The paper is [`LIGN 167 Project/Final Project Paper.docx`](LIGN%20167%20Project/Final%20Project%20Paper.docx).
+The paper is [`LIGN167_Final_Paper.pdf`](LIGN%20167%20Project/LIGN167_Final_Paper.pdf).
 
 ## Results at a glance
 
